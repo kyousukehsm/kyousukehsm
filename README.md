@@ -57,7 +57,7 @@ I am a passionate Information Technology graduate with a focus on building inter
 - **Tech Stack:** React, TypeScript, Vite, Gemini, Tailwind CSS.
 - **The Challenge:** Orchestrating real-time AI responses within a React state-machine while maintaining low-latency gameplay and a high-fidelity UI.
 
-### Tinig Katutubo (Private) — [View Project / Demo](https://kyousukedevo.itch.io/tinig-katutubo)
+### Tinig Katutubo (Private) — [View / Download Demo on itch.io](https://kyousukedevo.itch.io/tinig-katutubo)
 - **Description:** A specialized mobile application designed for kindergarten students to promote indigenous language and culture.
 - **Role:** Lead Application Developer (External Consultant).
 - **Tech Stack:** Android Studio, Kotlin/Java.
