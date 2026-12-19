@@ -40,7 +40,7 @@ I am a passionate Information Technology graduate with a focus on building inter
 
 ## Featured Projects
 
-### PrepAxis: The Chronicles of Prepositions (Private) — [Play / Download on itch.io](https://[your-itch-username].itch.io/[prepaxis-slug])
+### PrepAxis: The Chronicles of Prepositions (Private) — [Play / Download on itch.io](https://[kyousukedevo].itch.io/[prepaxis])
 - **Description:** An educational fantasy combat RPG built in Godot 4 where players channel English prepositions across 90 single-player stages (Spatial Citadel, Chronos Continuum, Vector Plains) and a 3-phase Void Demon King trial. Features three classes (Swordsman, Language Mage, Spearman), multiple-choice/fill-in-the-blank/sentence-generation mechanics, a curio shop, and serverless real-time LAN multiplayer (1v1 Arcane Duel and 2-player Co-Op Boss Raids with Dual Surge and Spectator Mode).
 - **Role:** Solo Developer
 - **Tech Stack:** Godot 4, GDScript, Android
